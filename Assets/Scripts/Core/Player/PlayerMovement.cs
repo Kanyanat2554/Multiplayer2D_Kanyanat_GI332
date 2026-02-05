@@ -6,22 +6,15 @@ using UnityEngine;
 public class PlayerMovement : NetworkBehaviour
 {
     [Header("References")]
-    [SerializeField]
-    private InputReader inputReader;
-    [SerializeField]
-    private Transform bodyTransform;
-    [SerializeField]
-    private Rigidbody2D rb;
-    [SerializeField]
-    private ParticleSystem dustCloud;
+    [SerializeField] private InputReader inputReader;
+    [SerializeField] private Transform bodyTransform;
+    [SerializeField] private Rigidbody2D rb;
+    [SerializeField] private ParticleSystem dustCloud;
 
     [Header("Settings")]
-    [SerializeField]
-    private float movementSpeed = 4f;
-    [SerializeField]
-    private float turningRate = 30f;
-    [SerializeField]
-    private float particleEmissionValue = 10f;
+    [SerializeField] private float movementSpeed = 4f;
+    [SerializeField] private float turningRate = 30f;
+    [SerializeField] private float particleEmissionValue = 10f;
     private ParticleSystem.EmissionModule emissionModule;
 
     private Vector2 previousMovementInput;

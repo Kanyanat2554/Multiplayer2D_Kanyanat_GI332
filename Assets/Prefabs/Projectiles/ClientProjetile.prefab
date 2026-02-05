@@ -176,4 +176,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6cad608c2449d04aa72f6b278d5528c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnOnDestroy
-  prefab: {fileID: 1215712058347662426, guid: 2c82249492e1dc54a867d598e835d74b, type: 3}
+  prefab: {fileID: 3096385598869114415, guid: 2c82249492e1dc54a867d598e835d74b, type: 3}
