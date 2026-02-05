@@ -6,7 +6,6 @@ public class ProjectileLauncher : NetworkBehaviour
     [Header("References")]
     [SerializeField]
     private InputReader inputReader;
-
     [SerializeField]
     private Transform projectileSpawnPoint;
     [SerializeField]
@@ -21,7 +20,6 @@ public class ProjectileLauncher : NetworkBehaviour
     [Header("Settings")]
     [SerializeField]
     private float projectileSpeed;
-
     [SerializeField]
     private float fireRate;
     [SerializeField]
@@ -30,7 +28,6 @@ public class ProjectileLauncher : NetworkBehaviour
     private bool shouldFire;
     private float previousFireTime;
     private float muzzleFlashTimer;
-
     public override void OnNetworkSpawn()
     {
         if (!IsOwner) { return; }
@@ -78,12 +75,17 @@ public class ProjectileLauncher : NetworkBehaviour
     private void PrimaryFireServerRpc(Vector3 spawnPos, Vector3 direction)
     {
         GameObject projectileInstance = Instantiate(
-            clientProjectilePrefab,
+            serverProjectilePrefab,
             spawnPos,
             Quaternion.identity);
 
         projectileInstance.transform.up = direction;
         Physics2D.IgnoreCollision(playerCollider, projectileInstance.GetComponent<Collider2D>());
+
+        if (projectileInstance.TryGetComponent<DealDamageOnContact>(out DealDamageOnContact dealDamage))
+        {
+            dealDamage.SetOwner(OwnerClientId);
+        }
 
         if (projectileInstance.TryGetComponent<Rigidbody2D>(out Rigidbody2D rb))
         {
@@ -101,7 +103,6 @@ public class ProjectileLauncher : NetworkBehaviour
         SpawnDummyProjectile(spawnPos, direction);
     }
 
-
     private void SpawnDummyProjectile(Vector3 spawnPos, Vector3 direction)
     {
         muzzleFlash.SetActive(true);
@@ -113,6 +114,7 @@ public class ProjectileLauncher : NetworkBehaviour
             Quaternion.identity);
 
         projectileInstance.transform.up = direction;
+
         Physics2D.IgnoreCollision(playerCollider, projectileInstance.GetComponent<Collider2D>());
 
         if (projectileInstance.TryGetComponent<Rigidbody2D>(out Rigidbody2D rb))
@@ -120,6 +122,4 @@ public class ProjectileLauncher : NetworkBehaviour
             rb.linearVelocity = rb.transform.up * projectileSpeed;
         }
     }
-
 }
-
