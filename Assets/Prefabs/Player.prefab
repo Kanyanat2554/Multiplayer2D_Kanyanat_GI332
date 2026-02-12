@@ -111,7 +111,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1256056875
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 200
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: a94bf141bd2044c4399e321445c83112, type: 3}
@@ -9964,7 +9964,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1256056875
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 20
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 9d8bd4f8481a773488649b18bd02cbc1, type: 3}
@@ -14918,6 +14918,7 @@ GameObject:
   - component: {fileID: 5840709987883363754}
   - component: {fileID: 5587002307218959819}
   - component: {fileID: 7109893136051975486}
+  - component: {fileID: 4486702317181880651}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -14956,7 +14957,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
-  GlobalObjectIdHash: 809161327
+  GlobalObjectIdHash: 668593666
   InScenePlacedSourceGlobalObjectIdHash: 0
   DeferredDespawnTick: 0
   Ownership: 1
@@ -15091,6 +15092,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileLauncher
   ShowTopMostFoldoutHeaderGroup: 1
   inputReader: {fileID: 11400000, guid: a93042f1fb8fc3a479e97df16ac79ae5, type: 2}
+  wallet: {fileID: 4486702317181880651}
   projectileSpawnPoint: {fileID: 8730175837812634}
   serverProjectilePrefab: {fileID: 7114993898311707994, guid: bc07ed80315fe6b4f9cbcf65d9eb82c2, type: 3}
   clientProjectilePrefab: {fileID: 6843969719608000536, guid: e494be2955bf7b343bc746d5207b699d, type: 3}
@@ -15099,6 +15101,7 @@ MonoBehaviour:
   projectileSpeed: 30
   fireRate: 0.75
   muzzleFlashDuration: 0.075
+  costToFire: 5
 --- !u!114 &5587002307218959819
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15130,6 +15133,21 @@ MonoBehaviour:
   ShowTopMostFoldoutHeaderGroup: 1
   cinemachineCamera: {fileID: 4096090541314956407}
   ownerPriority: 15
+--- !u!114 &4486702317181880651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810611004479147784}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8603e903531ca52429838b419a824b2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CoinWallet
+  ShowTopMostFoldoutHeaderGroup: 1
+  TotalCoins:
+    m_InternalValue: 0
 --- !u!1 &5691496999839526267
 GameObject:
   m_ObjectHideFlags: 0
@@ -15362,7 +15380,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1256056875
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 100
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 8769e4453ce5bc3429cfba7d58fbef13, type: 3}
@@ -15459,7 +15477,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1256056875
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 1a838243856331f4681c559527ad5846, type: 3}

@@ -2035,7 +2035,7 @@ MonoBehaviour:
     PlayerPrefab: {fileID: 4810611004479147784, guid: 0bb960adaab9dfb4db50aeaf98e78958, type: 3}
     Prefabs:
       NetworkPrefabsLists:
-      - {fileID: 11400000, guid: 8bc192eac47c9be43bd20426ad5d6a01, type: 2}
+      - {fileID: 11400000, guid: 38035b2390076064da537266fb272bac, type: 2}
     TickRate: 30
     ClientConnectionBufferTimeout: 10
     ConnectionApproval: 0
@@ -3367,6 +3367,85 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1645128991
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1645128994}
+  - component: {fileID: 1645128992}
+  - component: {fileID: 1645128993}
+  m_Layer: 0
+  m_Name: CoinSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1645128992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1645128991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
+  GlobalObjectIdHash: 2304467230
+  InScenePlacedSourceGlobalObjectIdHash: 0
+  DeferredDespawnTick: 0
+  Ownership: 1
+  AlwaysReplicateAsRoot: 0
+  SynchronizeTransform: 1
+  ActiveSceneSynchronization: 0
+  SceneMigrationSynchronization: 0
+  SpawnWithObservers: 1
+  DontDestroyWithOwner: 0
+  AutoObjectParentSync: 1
+  SyncOwnerTransformWhenParented: 1
+  AllowOwnerToParent: 0
+--- !u!114 &1645128993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1645128991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a51aa6bb6a0d5dc469c69e16daa0dff1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CoinSpawner
+  ShowTopMostFoldoutHeaderGroup: 1
+  coinPrefab: {fileID: -1764102979377054087, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
+  maxCoins: 200
+  coinValue: 10
+  xSpawnRange: {x: -50, y: 50}
+  ySpawnRange: {x: -50, y: 50}
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 1
+--- !u!4 &1645128994
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1645128991}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1661840623
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4234,71 +4313,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2113467803}
   m_CullTransparentMesh: 1
---- !u!1001 &3943181500022889849
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 95078789057582899, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: GlobalObjectIdHash
-      value: 3123382563
-      objectReference: {fileID: 0}
-    - target: {fileID: 95078789057582899, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: InScenePlacedSourceGlobalObjectIdHash
-      value: 2933762734
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 626707847762202671, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7898087877994369290, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
-      propertyPath: m_Name
-      value: CoinBase
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: b1d36ec4730d67d4190f58473fc92124, type: 3}
 --- !u!1001 &5638603453241595479
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4363,6 +4377,7 @@ SceneRoots:
   - {fileID: 1634939322}
   - {fileID: 560020864}
   - {fileID: 902417399}
+  - {fileID: 1645128994}
   - {fileID: 168418912}
   - {fileID: 813624349}
   - {fileID: 631837163}
@@ -4372,4 +4387,3 @@ SceneRoots:
   - {fileID: 1707859992}
   - {fileID: 594062848}
   - {fileID: 519420032}
-  - {fileID: 3943181500022889849}

@@ -50,7 +50,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3443145018439210290, guid: ac07f83dce455b04e97f9ef9ae7844bc, type: 3}
       propertyPath: GlobalObjectIdHash
-      value: 2643812247
+      value: 2933762734
       objectReference: {fileID: 0}
     - target: {fileID: 3443145018439210290, guid: ac07f83dce455b04e97f9ef9ae7844bc, type: 3}
       propertyPath: InScenePlacedSourceGlobalObjectIdHash
@@ -58,10 +58,37 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4828684075116417803, guid: ac07f83dce455b04e97f9ef9ae7844bc, type: 3}
       propertyPath: m_Name
-      value: CoinBase Variant
+      value: RespawningCoin
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4828684075116417803, guid: ac07f83dce455b04e97f9ef9ae7844bc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1764102979377054087}
   m_SourcePrefab: {fileID: 100100000, guid: ac07f83dce455b04e97f9ef9ae7844bc, type: 3}
+--- !u!212 &2101475178124945995 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3724682548446111818, guid: ac07f83dce455b04e97f9ef9ae7844bc, type: 3}
+  m_PrefabInstance: {fileID: 3357798016504955393}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7898087877994369290 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4828684075116417803, guid: ac07f83dce455b04e97f9ef9ae7844bc, type: 3}
+  m_PrefabInstance: {fileID: 3357798016504955393}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-1764102979377054087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7898087877994369290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 451d36cad5e3b874aafc30b4f103fef1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RespawningCoin
+  ShowTopMostFoldoutHeaderGroup: 1
+  spriteRenderer: {fileID: 2101475178124945995}

@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 889765426039540623}
   - component: {fileID: 3724682548446111818}
   - component: {fileID: -4271777755602363177}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: CoinBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -104,7 +104,7 @@ MonoBehaviour:
   UseHalfFloatPrecision: 0
   InLocalSpace: 0
   SwitchTransformSpaceWhenParented: 0
-  Interpolate: 1
+  Interpolate: 0
   SlerpPosition: 0
 --- !u!212 &3724682548446111818
 SpriteRenderer:

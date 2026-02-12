@@ -7,6 +7,8 @@ public class ProjectileLauncher : NetworkBehaviour
     [SerializeField]
     private InputReader inputReader;
     [SerializeField]
+    private CoinWallet wallet;
+    [SerializeField]
     private Transform projectileSpawnPoint;
     [SerializeField]
     private GameObject serverProjectilePrefab;
@@ -24,6 +26,8 @@ public class ProjectileLauncher : NetworkBehaviour
     private float fireRate;
     [SerializeField]
     private float muzzleFlashDuration;
+    [SerializeField]
+    private int costToFire;
 
     private bool shouldFire;
     private float previousFireTime;
@@ -60,6 +64,8 @@ public class ProjectileLauncher : NetworkBehaviour
 
         if (Time.time < (1 / fireRate) + previousFireTime) { return; }
 
+        if (wallet.TotalCoins.Value < costToFire) { return; }
+
         PrimaryFireServerRpc(projectileSpawnPoint.position, projectileSpawnPoint.up);
         SpawnDummyProjectile(projectileSpawnPoint.position, projectileSpawnPoint.up);
 
@@ -74,6 +80,9 @@ public class ProjectileLauncher : NetworkBehaviour
     [Rpc(SendTo.Server)]
     private void PrimaryFireServerRpc(Vector3 spawnPos, Vector3 direction)
     {
+        if (wallet.TotalCoins.Value < costToFire) { return; }
+        wallet.SpendCoins(costToFire);
+
         GameObject projectileInstance = Instantiate(
             serverProjectilePrefab,
             spawnPos,
