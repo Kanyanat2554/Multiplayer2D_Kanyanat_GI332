@@ -8,6 +8,11 @@ public class TankPlayer : NetworkBehaviour
     [SerializeField]
     private CinemachineCamera cinemachineCamera;
 
+    [field: SerializeField]
+    public Health Health { get; private set; }
+    [field: SerializeField]
+    public CoinWallet Wallet { get; private set; }
+
     [Header("Settings")]
     [SerializeField]
     private int ownerPriority = 15;
@@ -21,4 +26,3 @@ public class TankPlayer : NetworkBehaviour
 
     }
 }
-

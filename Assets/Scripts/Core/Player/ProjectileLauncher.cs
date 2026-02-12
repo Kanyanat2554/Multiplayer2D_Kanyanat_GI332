@@ -27,7 +27,7 @@ public class ProjectileLauncher : NetworkBehaviour
     [SerializeField]
     private float muzzleFlashDuration;
     [SerializeField]
-    private int costToFire;
+    private int costToFire = 5;
 
     private bool shouldFire;
     private float previousFireTime;

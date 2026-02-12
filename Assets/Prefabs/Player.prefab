@@ -15132,6 +15132,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TankPlayer
   ShowTopMostFoldoutHeaderGroup: 1
   cinemachineCamera: {fileID: 4096090541314956407}
+  <Health>k__BackingField: {fileID: 5587002307218959819}
+  <Wallet>k__BackingField: {fileID: 4486702317181880651}
   ownerPriority: 15
 --- !u!114 &4486702317181880651
 MonoBehaviour:
