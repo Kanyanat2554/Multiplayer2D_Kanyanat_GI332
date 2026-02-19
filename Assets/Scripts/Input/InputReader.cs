@@ -25,6 +25,10 @@ public class InputReader : ScriptableObject, IPlayerActions
 
         controls.Player.Enable();
     }
+    private void OnDisable()
+    {
+        controls.Player.Disable();
+    }
 
     public void OnMove(InputAction.CallbackContext context)
     {

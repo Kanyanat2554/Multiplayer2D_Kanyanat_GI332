@@ -186,7 +186,7 @@ MonoBehaviour:
     PlayerPrefab: {fileID: 4810611004479147784, guid: 0bb960adaab9dfb4db50aeaf98e78958, type: 3}
     Prefabs:
       NetworkPrefabsLists:
-      - {fileID: 11400000, guid: 8bc192eac47c9be43bd20426ad5d6a01, type: 2}
+      - {fileID: 11400000, guid: 38035b2390076064da537266fb272bac, type: 2}
     TickRate: 30
     ClientConnectionBufferTimeout: 10
     ConnectionApproval: 0
