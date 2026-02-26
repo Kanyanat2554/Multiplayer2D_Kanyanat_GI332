@@ -3,8 +3,7 @@ using UnityEngine;
 
 public class MainMenu : MonoBehaviour
 {
-    [SerializeField]
-    private TMP_InputField joinCodeField;
+    [SerializeField] private TMP_InputField joinCodeField;
 
     private void Start()
     {

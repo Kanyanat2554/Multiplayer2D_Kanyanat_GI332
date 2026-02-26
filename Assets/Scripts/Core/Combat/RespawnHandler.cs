@@ -4,8 +4,7 @@ using UnityEngine;
 
 public class RespawnHandler : NetworkBehaviour
 {
-    [SerializeField]
-    private NetworkObject playerPrefab;
+    [SerializeField] private NetworkObject playerPrefab;
 
     public override void OnNetworkSpawn()
     {
