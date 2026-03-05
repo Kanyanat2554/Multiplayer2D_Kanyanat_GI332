@@ -758,6 +758,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ApplicationController
   clientPrefab: {fileID: 3866135098024233711, guid: f8a5acf02d83ef7429dff33db1ec8a9d, type: 3}
   hostPrefab: {fileID: 8935694591075409125, guid: 20610809de55d9146838dbb83109ce2a, type: 3}
+  playerPrefab: {fileID: 251588595246944918, guid: 0bb960adaab9dfb4db50aeaf98e78958, type: 3}
 --- !u!4 &1649878314
 Transform:
   m_ObjectHideFlags: 0
