@@ -10150,7 +10150,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 0, b: 0.47946072, a: 1}
+  m_Color: {r: 0.6509434, g: 0, b: 0.31143165, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -15200,6 +15200,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileLauncher
   ShowTopMostFoldoutHeaderGroup: 1
+  player: {fileID: 7109893136051975486}
   inputReader: {fileID: 11400000, guid: a93042f1fb8fc3a479e97df16ac79ae5, type: 2}
   wallet: {fileID: 4486702317181880651}
   projectileSpawnPoint: {fileID: 8730175837812634}
@@ -15297,6 +15298,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CoinWallet
   ShowTopMostFoldoutHeaderGroup: 1
+  health: {fileID: 5587002307218959819}
+  coinPrefab: {fileID: -7006199061734681579, guid: 0a344c6c84f9a1c438bf0b39e8b60eac, type: 3}
+  coinSpread: 3
+  bountyPercentage: 50
+  bountyCoinCount: 10
+  minBountyCoinValue: 5
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 1
   TotalCoins:
     m_InternalValue: 0
 --- !u!114 &1257973246942986995

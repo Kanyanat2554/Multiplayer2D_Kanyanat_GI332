@@ -60,6 +60,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: -7872823711719104249}
   m_SourcePrefab: {fileID: 100100000, guid: 5ec2871f8325ed54d9ec8927e67ff007, type: 3}
+--- !u!114 &133856860016722231 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5608698192445457458, guid: 5ec2871f8325ed54d9ec8927e67ff007, type: 3}
+  m_PrefabInstance: {fileID: 5480202695008421125}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7114993898311707994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb293fd1b8ccdaf4e80a1470caf960ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Projectile
 --- !u!1 &7114993898311707994 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3364221976702707807, guid: 5ec2871f8325ed54d9ec8927e67ff007, type: 3}
@@ -77,4 +88,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7d6f489036be55547a9f1eb903558fc1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DealDamageOnContact
-  damage: 5
+  projectile: {fileID: 133856860016722231}
+  damage: 25

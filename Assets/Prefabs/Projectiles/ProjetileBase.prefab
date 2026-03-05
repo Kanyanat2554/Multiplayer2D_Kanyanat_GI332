@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: -5117093335205542859}
   - component: {fileID: 4367616794825056853}
   - component: {fileID: 6155015090863039612}
+  - component: {fileID: 5608698192445457458}
   m_Layer: 6
   m_Name: ProjetileBase
   m_TagString: Untagged
@@ -123,3 +124,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e0711d0fcddafe145be1fa7f29a5dab9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroySelfOnContact
+  projectile: {fileID: 5608698192445457458}
+--- !u!114 &5608698192445457458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3364221976702707807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb293fd1b8ccdaf4e80a1470caf960ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Projectile
